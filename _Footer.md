@@ -1,1 +1,1 @@
-**Warning:** We are not liable for any damages or costs inuring from following out directions.
+**Warning:** We are not liable for any damages or costs inuring from following our directions.
