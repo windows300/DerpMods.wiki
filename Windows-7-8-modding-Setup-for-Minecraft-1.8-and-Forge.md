@@ -15,5 +15,5 @@
 
 ###Linux Instructions###   
 **Note:** *These instructions have been tested on the most recent versions of Ubuntu. It may or may not work on other Linux distro's depending on your OS base. On this repository we are only going to support Ubuntu.*  
-1. Uninstall the OpenJDK if you have it installed (**YOU MUST DO THIS**).
+1. Uninstall the OpenJDK if you have it installed (**YOU MUST DO THIS**).  
 2. Install the official Oracle Java and JDK from [here](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) (they both get installed at the same time, beat that windows).  
