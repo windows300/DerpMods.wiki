@@ -1,5 +1,3 @@
-##*This page is a work in progress*##
-
 #Basic Setup for Minecraft 1.8.1 Modders#
 **Note:** *If your not one of the 18.4 Million people who have bought Minecraft please do. We do not support piracy in this repository so [please buy](https://minecraft.net) it if you want to mod.*
 ##How to setup##
@@ -22,4 +20,11 @@
 4. Download the latest forge for 1.8.1 from <http://files.minecraftforge.net>. This is the ONLY official place for Forge. Extract it to a empty folder in somewhere. Open up a terminal window and navigate to the new folder. type **./gradlew setupDecompWorkspace eclipse** , it will run for a while depending on your Internet connection. 
 5. If you want git install it via command line:  **sudo apt-get install git** should do it. Look online on how to use Git by command interface.
 6. Unzip Eclipse somewhere and Open it. When it asks for a Workspace directory navigate to the place where you installed Forge. Then select the folder called eclipse.
-7. Your all set up now!
+7. Your all set up now!  
+
+###Macs###  
+
+We do not have a mac. Sorry we cannot help you. If you would like to donate one to the developers then contact Windows300.
+
+##What to do next?##  
+Come back soon to see our modding instructions.
