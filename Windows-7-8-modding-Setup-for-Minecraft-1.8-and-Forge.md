@@ -13,3 +13,5 @@
 7. Open up *Eclipse*. When it asks you for *Workspace* folder navigate to the *Root Directory* and select the folder called *eclipse*. **Note:** *I usually don't make this the default Workspace to open because I work on other projects and I can set the Workspace before it starts. If all your doing is modding with eclipse than go ahead set it as default Workspace.*
 8. Your all setup now for modding.  
 ###Linux Instructions###   
+**Note:** *These instructions have been tested on the most recent versions of Ubuntu. It may or may not work on other Linux distro's depending on your OS base. On this repository we are only going to support Ubuntu.*  
+1. hi
