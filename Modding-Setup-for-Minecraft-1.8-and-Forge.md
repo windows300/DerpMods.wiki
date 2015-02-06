@@ -19,4 +19,7 @@
 1. Uninstall the OpenJDK if you have it installed (**YOU MUST DO THIS**).  
 2. Install the official Oracle Java and JDK from [here](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) (they both get installed at the same time, beat that windows).  
 3. Download Eclipse **for Java Developer** from [their website](https://www.eclipse.org/downloads/). Not sure what to download? If you have a computer within the last 4 or 5 years you probably have 64 bit so download the "Linux 64" version.  
-4. Download the latest forge for 1.8.1 from <http://files.minecraftforge.net>. This is the ONLY official place for Forge. Extract it to a empty folder in somewhere. Open up a terminal window and navigate to the new folder. type **./gradlew setupDecompWorkspace eclipse** , it will run for a while depending on your Internet connection.  
+4. Download the latest forge for 1.8.1 from <http://files.minecraftforge.net>. This is the ONLY official place for Forge. Extract it to a empty folder in somewhere. Open up a terminal window and navigate to the new folder. type **./gradlew setupDecompWorkspace eclipse** , it will run for a while depending on your Internet connection. 
+5. If you want git install it via command line:  **sudo apt-get install git** should do it. Look online on how to use Git by command interface.
+6. Unzip Eclipse somewhere and Open it. When it asks for a Workspace directory navigate to the place where you installed Forge. Then select the folder called eclipse.
+7. Your all set up now!
