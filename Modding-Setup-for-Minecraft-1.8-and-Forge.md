@@ -13,7 +13,10 @@
 7. Open up *Eclipse*. When it asks you for *Workspace* folder navigate to the *Root Directory* and select the folder called *eclipse*. **Note:** *I usually don't make this the default Workspace to open because I work on other projects and I can set the Workspace before it starts. If all your doing is modding with eclipse than go ahead set it as default Workspace.*
 8. Your all setup now for modding.  
 
-###Linux Instructions###   
+###Linux Instructions###
+
 **Note:** *These instructions have been tested on the most recent versions of Ubuntu. It may or may not work on other Linux distro's depending on your OS base. On this repository we are only going to support Ubuntu.*  
 1. Uninstall the OpenJDK if you have it installed (**YOU MUST DO THIS**).  
 2. Install the official Oracle Java and JDK from [here](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) (they both get installed at the same time, beat that windows).  
+3. Download Eclipse **for Java Developer** from [their website](https://www.eclipse.org/downloads/). Not sure what to download? If you have a computer within the last 4 or 5 years you probably have 64 bit so download the "Linux 64" version.  
+4. Download the latest forge for 1.8.1 from <http://files.minecraftforge.net>. This is the ONLY official place for Forge. Extract it to a empty folder in somewhere. Open up a terminal window and navigate to the new folder. type **./gradlew setupDecompWorkspace eclipse** , it will run for a while depending on your Internet connection.  
