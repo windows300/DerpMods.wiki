@@ -12,6 +12,7 @@
 6. *Optional:* If you want to clone this or work on another GitHub repository install [GitHub for Windows](https://windows.github.com/). In the Github app you make a new Repo or select an existing one. When it asks for a folder navigate and select the folder where you installed forge (let's call it the Root Directory). In **Eclipse** you will see a folder named the project you made in the workspace window. Right click the folder and select under *Build Path* (the folder where you put the forge files), *Use folder as Src*.
 7. Open up *Eclipse*. When it asks you for *Workspace* folder navigate to the *Root Directory* and select the folder called *eclipse*. **Note:** *I usually don't make this the default Workspace to open because I work on other projects and I can set the Workspace before it starts. If all your doing is modding with eclipse than go ahead set it as default Workspace.*
 8. Your all setup now for modding.  
+
 ###Linux Instructions###   
 **Note:** *These instructions have been tested on the most recent versions of Ubuntu. It may or may not work on other Linux distro's depending on your OS base. On this repository we are only going to support Ubuntu.*  
 1. hi
