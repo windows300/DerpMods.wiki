@@ -7,3 +7,4 @@ DerpMods was started as a way for it's creators to learn the new way to program 
 **Yes you can**, just look around this wiki for tutorials and even take a peek at the code in the main Repository. Any questions just ask, we want more people to make more amazing Minecraft mods.
 
 ##Links##
+[[Modding Setup for Minecraft 1.8.1|Modding and Setup for Minecraft 1.8.1 and Forge]]
