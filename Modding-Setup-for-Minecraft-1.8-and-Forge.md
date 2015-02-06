@@ -3,12 +3,13 @@
 #Basic Setup for Minecraft 1.8.1 Modders#
 **Note:** *If your not one of the 18.4 Million people who have bought Minecraft please do. We do not support piracy in this repository so [please buy](https://minecraft.net) it if you want to mod.*
 ##How to setup##
-###1. Windows 7/8###
+###* Windows 7/8###
 1. Install Java Development Kit from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (if you do not know about what to download, if your computer was made within last 4 years you probably have a 64 bit machine).  
 2. Download the **Eclipse for Java developers** IDE from [here](https://www.eclipse.org/downloads/). You can use another IDE if you want but you will not find support regarding IDE differences from here if you do.  
 3. Download the latest Forge for **Minecraft 1.8.1**. Forge downloads can be found [here](http://files.minecraftforge.net).
 4. Extract the zip you got from Forge into a folder. Move your cursor to an empty spot in the file window. Hold **Shift** while you **Right Click** on the mouse. Select *Open Command Window Here*. Insert this command into the window: **gradlew setupDecompWorkspace eclipse**. It will run for a while depending on your Internet speed.
 5. Go get a snack while you wait for step 4. You know coffee is good for programmers!
-6. *Optional:* If you want to clone this or work on another GitHub repository install [GitHub for Windows](https://windows.github.com/). In the root directory (the folder where you put the forge files) make a new folder. In the Github app you make a new Repo or select this an existing one. When it asks for a folder navigate and select the new folder you just made in the root directory. In **Eclipse** you  will see your folder in the workspace window. Right click the folder and select under *Build Path* (the folder where you put the forge files), *Use folder as Src*.
-7. Open up *Eclipse*. When it asks you for *Workspace* folder navigate to the *Root Directory* and select the folder called *eclipse*.
-8. Your all setup now for modding.
+6. *Optional:* If you want to clone this or work on another GitHub repository install [GitHub for Windows](https://windows.github.com/). In the Github app you make a new Repo or select an existing one. When it asks for a folder navigate and select the folder where you installed forge (let's call it the Root Directory). In **Eclipse** you will see a folder named the project you made in the workspace window. Right click the folder and select under *Build Path* (the folder where you put the forge files), *Use folder as Src*.
+7. Open up *Eclipse*. When it asks you for *Workspace* folder navigate to the *Root Directory* and select the folder called *eclipse*. **Note:** *I usually don't make this the default Workspace to open because I work on other projects and I can set the Workspace before it starts. If all your doing is modding with eclipse than go ahead set it as default Workspace.*
+8. Your all setup now for modding.  
+###2. Linux###
